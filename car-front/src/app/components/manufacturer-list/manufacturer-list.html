@@ -1,0 +1,8 @@
+<h2>Fabricantes</h2>
+<div class="grid">
+  <div class="card" *ngFor="let m of manufacturers" [routerLink]="['/manufacturer', m.id]">
+    <h3>{{ m.name }}</h3>
+    <p><strong>País:</strong> {{ m.country }}</p>
+    <p *ngIf="m.vehicleTypes?.length"><strong>Tipos de vehículos:</strong> {{ m.vehicleTypes.join(', ') }}</p>
+  </div>
+</div>

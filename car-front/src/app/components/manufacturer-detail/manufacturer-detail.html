@@ -1,0 +1,8 @@
+<div *ngIf="manufacturer">
+  <h2>{{ manufacturer.name }}</h2>
+  <p><strong>País:</strong> {{ manufacturer.country }}</p>
+  <p *ngIf="manufacturer.vehicleTypes?.length">
+    <strong>Tipos de vehículos:</strong> {{ manufacturer.vehicleTypes.join(', ') }}
+  </p>
+  <button (click)="volver()" class="volver-btn">Volver</button>
+</div>
